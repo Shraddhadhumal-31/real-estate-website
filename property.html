@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate | Property Details</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Common Navbar -->
+    <div id="siteHeader"></div>
+
+    <main class="detailMain">
+
+        <!-- Property Title -->
+        <div class="detailTitle">
+            <div>
+                <h1>Light and Modern House</h1>
+                <p id="detailCity">
+                    <i class="fa-solid fa-location-dot"></i> Austin, TX
+                </p>
+
+                <div class="detailBadges">
+                    <span class="badgeStatic" id="detailStatus">FOR RENT</span>
+                    <span class="badgeStatic featuredBadge">FEATURED</span>
+                </div>
+            </div>
+
+            <h2 id="detailPrice">$4,500/mo</h2>
+        </div>
+
+        <!-- Gallery and Inquiry Form -->
+        <div class="detailTop">
+
+            <div class="gallery">
+                <img id="mainPhoto" src="./assets/house7.png" alt="Property">
+
+                <div class="thumbs" id="galleryThumbs"></div>
+
+                <button class="galleryNext" id="galleryNext" aria-label="Next photo">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <form class="inquiryForm detailInquiry demoForm">
+
+                <h3>Submit an inquiry</h3>
+                <hr>
+
+                <div class="agent">
+                    <img src="./assets/agent.png" alt="Martha Stewart">
+                    <div>
+                        <b>Martha Stewart</b>
+                        <small>Property Consultant</small>
+                    </div>
+                </div>
+
+                <label class="inquiryGroup">
+                    Name
+                    <input type="text" placeholder="John Doe" required>
+                </label>
+
+                <label class="inquiryGroup">
+                    Email
+                    <input type="email" placeholder="email@domain.com" required>
+                </label>
+
+                <label class="inquiryGroup">
+                    Phone (Optional)
+                    <input type="tel" placeholder="+1 (123) 456-0509">
+                </label>
+
+                <label class="inquiryGroup">
+                    Message
+                    <textarea placeholder="Please Enter Your Message" required></textarea>
+                </label>
+
+                <button type="submit" class="submitBtn">Submit</button>
+
+            </form>
+        </div>
+
+        <!-- Overview -->
+        <section class="panel">
+            <h2>Overview</h2>
+
+            <div class="overview">
+                <div>
+                    <small>Property Type</small>
+                    <b data-detail="type">Shared House</b>
+                </div>
+
+                <div>
+                    <small>Year Built</small>
+                    <b>2015</b>
+                </div>
+
+                <div>
+                    <small>Size (m²)</small>
+                    <b><i class="fa-solid fa-ruler-combined"></i>
+                        <span data-detail="area">1950</span>
+                    </b>
+                </div>
+
+                <div>
+                    <small>Bedrooms</small>
+                    <b><i class="fa-solid fa-bed"></i>
+                        <span data-detail="beds">6</span>
+                    </b>
+                </div>
+
+                <div>
+                    <small>Bathrooms</small>
+                    <b><i class="fa-solid fa-shower"></i>
+                        <span data-detail="baths">3</span>
+                    </b>
+                </div>
+
+                <div>
+                    <small>Garage</small>
+                    <b><i class="fa-solid fa-warehouse"></i> 2</b>
+                </div>
+            </div>
+        </section>
+
+        <!-- Address -->
+        <section class="panel">
+            <h2>Address</h2>
+
+            <div class="pairs">
+                <div><b>Address</b><span>7409 Knollwood Cove, 78731</span></div>
+                <div><b>Zip/Postal Code</b><span>78731</span></div>
+                <div><b>City</b><span>Austin</span></div>
+                <div><b>Area</b><span>Knollwood</span></div>
+                <div><b>State/county</b><span>Texas</span></div>
+                <div><b>Country</b><span>United States</span></div>
+            </div>
+        </section>
+
+        <!-- Description -->
+        <section class="panel">
+            <h2>Description</h2>
+
+            <p>
+                Lorem Ipsum is simply dummy text of the printing and
+                typesetting industry. Lorem Ipsum has been the industry's
+                standard dummy text ever since the 1500s, when an unknown
+                printer took a galley of type and scrambled it to make a
+                type specimen book. It has survived not only five centuries,
+                but also the leap into electronic typesetting, remaining
+                essentially unchanged. It was popularised in the 1960s
+                with the release of Letraset sheets containing Lorem Ipsum
+                passages, and more recently with desktop publishing software
+                like Aldus PageMaker including versions of Lorem Ipsum.
+            </p>
+        </section>
+
+        <!-- Property Details -->
+        <section class="panel">
+            <h2>Details</h2>
+
+            <div class="pairs">
+                <div><b>Property ID</b><span>MT1651674</span></div>
+                <div><b>Property Size</b><span data-detail="size">1950 m²</span></div>
+                <div><b>Property Type:</b><span data-detail="type">Shared House</span></div>
+                <div><b>Property Status</b><span data-detail="status">For Rent</span></div>
+                <div><b>Bedrooms</b><span data-detail="beds">6</span></div>
+                <div><b>Bathrooms</b><span data-detail="baths">3</span></div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="panel">
+            <h2>Features</h2>
+            <div class="features" id="propertyFeatures"></div>
+        </section>
+
+    </main>
+
+    <!-- Featured Listings -->
+    <section class="featuredSection container">
+
+        <div class="sectionHeading">
+            <h2>Featured Listings</h2>
+            <p>Browse our wide range of featured properties.</p>
+        </div>
+
+        <div class="featuredGrid" id="featuredGrid"></div>
+
+        <div class="paginationDots">
+            <button class="dot active" aria-label="Slide 1"></button>
+            <button class="dot" aria-label="Slide 2"></button>
+            <button class="dot" aria-label="Slide 3"></button>
+            <button class="dot" aria-label="Slide 4"></button>
+            <button class="dot" aria-label="Slide 5"></button>
+        </div>
+
+    </section>
+
+    <!-- Common Footer -->
+    <div id="siteFooter"></div>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>

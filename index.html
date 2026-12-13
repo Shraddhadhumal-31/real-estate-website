@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Real Estate Website</title>
+  <link href="./style.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div id="siteHeader">
+  </div>
+  <section class="heroSection" id="home">
+   <div class="heroContent">
+    <h1>YOUR DREAM HOME</h1>
+    <p>IS ONE CLICK AWAY</p>
+    <div class="propertySearch">
+     <div class="searchTabs">
+      <button class="active" data-filter="" type="button">ALL UNITS</button>
+      <button data-filter="rent" type="button">FOR RENT</button>
+      <button data-filter="sale" type="button">FOR SALE</button>
+     </div>
+     <form class="searchForm" id="searchForm">
+      <div class="formGroup">
+       <label for="type">LOOKING FOR</label>
+       <select id="type">
+        <option value="">Property Type</option>
+        <option value="house">House</option>
+        <option value="villa">Villa</option>
+        <option value="apartment">Apartment</option>
+       </select>
+      </div>
+      <div class="formGroup">
+       <label for="city">LOCATION</label>
+       <select id="city">
+        <option value="">All Cities</option>
+        <option value="austin">Austin</option>
+       </select>
+      </div>
+      <div class="formGroup">
+       <label for="beds">PROPERTY SIZE</label>
+       <select id="beds">
+        <option value="">Bedrooms</option>
+        <option value="2">2 Bedrooms</option>
+        <option value="3">3 Bedrooms</option>
+        <option value="4">4 Bedrooms</option>
+        <option value="6">6 Bedrooms</option>
+       </select>
+      </div>
+      <div class="formGroup">
+       <label for="budget">BUDGET</label>
+       <select id="budget">
+        <option value="">Max. Price</option>
+        <option value="2000">$2,000</option>
+        <option value="5000">$5,000</option>
+        <option value="300000">$300,000</option>
+        <option value="500000">$500,000</option>
+       </select>
+      </div>
+      <button class="searchBtn" type="submit">Search</button>
+     </form>
+    </div>
+   </div>
+  </section>
+  <section class="exploreSection" id="explore">
+   <div class="container">
+    <div class="sectionHeading">
+     <h2>Explore Our Properties</h2>
+     <p>
+      Enjoy the variety of 100+ Different
+                    properties in the market!
+     </p>
+    </div>
+    <div class="exploreGrid" id="exploreGrid">
+    </div>
+    <p hidden="" id="noResults">No matching properties found.</p>
+    <div class="loadMoreContainer">
+     <button class="loadMoreBtn" id="loadMore">Load More</button>
+    </div>
+   </div>
+  </section>
+  <section class="wideSection" id="about">
+   <div class="container wideGrid">
+    <img alt="Kitchen" class="wideKitchen" src="./assets/kitchen.png"/>
+    <img alt="Staircase" class="wideStairs" src="./assets/stairs.png"/>
+    <div class="wideText">
+     <h2>Wide Selection Of Properties</h2>
+     <p>
+      Lorem Ipsum is simply dummy text of
+                    the printing and typesetting industry.
+                    Lorem Ipsum has been the industry's
+                    standard.
+     </p>
+     <div class="blueLine">
+     </div>
+    </div>
+    <img alt="Bathroom" class="wideBath" src="./assets/bathroom.png"/>
+    <img alt="Entrance" class="wideStairs1" src="./assets/stairs1.png"/>
+    <img alt="Staircase" class="wideStairs2" src="./assets/stairs2.png"/>
+   </div>
+  </section>
+  <section class="serviceSection" id="contact">
+   <div class="container serviceLayout">
+    <div class="serviceContent" id="serviceContent">
+     <div class="serviceHeading">
+      <h2>
+       Why Our
+       <br/>
+       Service Is The
+       <br/>
+       Perfect Choice?
+      </h2>
+      <div class="whiteLine">
+      </div>
+     </div>
+    </div>
+    <form class="inquiryForm demoForm">
+     <h3>Real Estate Inquiry Form</h3>
+     <hr/>
+     <div class="inquiryGroup">
+      <label for="inquiryType">Inquiry Type</label>
+      <select id="inquiryType">
+       <option>Renting Property</option>
+       <option>Buying Property</option>
+       <option>Selling Property</option>
+      </select>
+     </div>
+     <div class="inquiryGroup">
+      <label for="name">Name</label>
+      <input id="name" placeholder="John Doe" required="" type="text"/>
+     </div>
+     <div class="inquiryGroup">
+      <label for="email">Email</label>
+      <input id="email" placeholder="example@domain.com" required="" type="email"/>
+     </div>
+     <div class="inquiryGroup">
+      <label for="phone">Phone (Optional)</label>
+      <input id="phone" placeholder="+1 (123) 456-0509" type="tel"/>
+     </div>
+     <div class="inquiryGroup">
+      <label for="message">Message</label>
+      <textarea id="message" placeholder="Please Enter Your Message" required=""></textarea>
+     </div>
+     <div class="submitContainer">
+      <button class="submitBtn" type="submit">Submit</button>
+     </div>
+    </form>
+   </div>
+  </section>
+  <section class="featuredSection" id="featuredListing">
+   <div class="container">
+    <div class="sectionHeading">
+     <h2>Featured Listings</h2>
+     <p>Browse our wide range of featured properties.</p>
+    </div>
+    <div class="featuredGrid" id="featuredGrid">
+    </div>
+    <div class="paginationDots">
+     <button aria-label="Featured slide 1" class="dot active">
+     </button>
+     <button aria-label="Featured slide 2" class="dot">
+     </button>
+     <button aria-label="Featured slide 3" class="dot">
+     </button>
+     <button aria-label="Featured slide 4" class="dot">
+     </button>
+     <button aria-label="Featured slide 5" class="dot">
+     </button>
+    </div>
+   </div>
+  </section>
+  <section class="testimonialSection">
+   <div class="container">
+    <div class="sectionHeading">
+     <h2>Testimonials</h2>
+     <p>What Our Clients Say About Us!</p>
+    </div>
+    <div class="testimonialLayout">
+     <button aria-label="Previous testimonial" class="testArrow" data-direction="-1">
+      <i class="fa-solid fa-chevron-left">
+      </i>
+     </button>
+     <div class="testGrid" id="testGrid">
+     </div>
+     <button aria-label="Next testimonial" class="testArrow" data-direction="1">
+      <i class="fa-solid fa-chevron-right">
+      </i>
+     </button>
+    </div>
+   </div>
+  </section>
+  <div id="siteFooter">
+  </div>
+  <script src="./script.js">
+  </script>
+ </body>
+</html>
